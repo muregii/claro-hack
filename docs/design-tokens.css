@@ -1,0 +1,73 @@
+/* Claro proposed web tokens, v0.6. Product palette follows the founder's warm orange/beige direction. */
+@font-face {
+  font-family: "Geist Sans";
+  src: url("./assets/GeistSans-variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("./assets/DMSans-variable.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 1000;
+  font-display: swap;
+}
+:root {
+  color-scheme: light;
+  font-family: "DM Sans", Arial, ui-sans-serif, system-ui, sans-serif;
+  --claro-font-ui: "DM Sans", Arial, ui-sans-serif, system-ui, sans-serif;
+  --claro-canvas: #fffdf9;
+  --claro-surface: #ffffff;
+  --claro-surface-soft: #f0e4d0;
+  --claro-ink: #322f2f;
+  --claro-ink-muted: #675b56;
+  --claro-action: #9f4e00;
+  --claro-action-hover: #8c4200;
+  --claro-action-soft: #fff0dc;
+  --claro-brand-sun: #fda80f;
+  --claro-border: #d9c8b0;
+  --claro-caution: #8a4b18;
+  --claro-caution-soft: #fff4e4;
+  --claro-critical: #852923;
+  --claro-critical-soft: #fceae7;
+  --claro-success: #216447;
+  --claro-success-soft: #eaf5ee;
+  --claro-info: #265d70;
+  --claro-info-soft: #eff4f7;
+  --claro-focus: #8c4200;
+  --claro-radius-input: 8px;
+  --claro-radius-button: 12px;
+  --claro-radius-card: 16px;
+  --claro-space-1: 4px;
+  --claro-space-2: 8px;
+  --claro-space-3: 12px;
+  --claro-space-4: 16px;
+  --claro-space-6: 24px;
+  --claro-space-8: 32px;
+  --claro-space-12: 48px;
+  --claro-space-16: 64px;
+  --claro-text-body: 1.0625rem;
+  --claro-text-support: .9375rem;
+  --claro-text-label: 1rem;
+  --claro-text-section: 1.375rem;
+  --claro-text-page: 2rem;
+  --claro-control-min: 48px;
+}
+
+[data-text-size="large"] {
+  --claro-text-body: 1.3125rem;
+  --claro-text-support: 1.1875rem;
+  --claro-text-label: 1.25rem;
+  --claro-text-section: 1.625rem;
+  --claro-text-page: 2.25rem;
+  --claro-control-min: 56px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}

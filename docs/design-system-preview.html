@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Claro Design System</title>
+  <link rel="stylesheet" href="./design-tokens.css">
+  <link rel="stylesheet" href="./design-system-site.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="topbar">
+    <a class="identity" href="#introduction" aria-label="Claro Design System home"><span class="logo-crop" aria-hidden="true"><img src="./assets/claro-logo.png" alt=""></span><span>Design System</span></a>
+    <label class="search-wrap"><svg class="icon" aria-hidden="true"><use href="./claro-icons.svg#search"></use></svg><span class="sr-only">Search sections</span><input id="site-search" type="search" placeholder="Search Claro" autocomplete="off"><kbd>⌘ K</kbd></label>
+    <div class="theme-controls" role="group" aria-label="Display theme"><button type="button" id="light-theme" aria-label="Light theme" aria-pressed="true">☼</button><button type="button" id="dark-theme" aria-label="Dark theme" aria-pressed="false">◐</button></div>
+  </header>
+  <div class="site-layout">
+    <aside class="sidebar" aria-label="Design system navigation">
+      <nav id="sidebar-nav">
+        <div class="nav-group"><div class="nav-title">Foundations</div><a class="active" href="#introduction">Introduction</a><a href="#brand">Brand</a><a href="#colors">Colors</a><a href="#typography">Typography</a><a href="#icons">Icons</a><a href="#layout">Layout</a></div>
+        <div class="nav-group"><div class="nav-title">Components</div><a href="#buttons">Button</a><a href="#forms">Input and choice</a><a href="#status">Status and alerts</a><a href="#cards">Cards</a><a href="#navigation">Navigation</a></div>
+        <div class="nav-group"><div class="nav-title">Patterns</div><a href="#patient">Patient handoff</a><a href="#audio">Audio</a><a href="#offline">Offline</a><a href="#reminders">Reminders</a><a href="#language">Language</a><a href="#clinic">Clinic workflow</a></div>
+        <div class="nav-group"><div class="nav-title">Resources</div><a href="./design-system.md">Written specification ↗</a><a href="./brand-reference.md">Pitch brand reference ↗</a><a href="./component-catalog.md">Component catalog ↗</a><a href="./icons.md">Icon rules ↗</a><a href="./design-tokens.css">CSS tokens ↗</a></div>
+        <p id="no-results" hidden>No matching sections.</p>
+      </nav>
+    </aside>
+    <main id="content" class="content">
+      <section id="introduction" class="doc-section intro">
+        <div class="section-heading"><div class="overline">Foundations / Introduction</div><h1>Claro Design System</h1><p>Building blocks for calm, clear patient and clinic experiences.</p></div>
+        <div class="feature-grid">
+          <a class="feature-card" href="#colors"><div class="feature-art swatch-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="feature-copy"><strong>Colors</strong><span>A restrained, accessible palette with semantic roles.</span></div></a>
+          <a class="feature-card" href="#icons"><div class="feature-art icon-art" aria-hidden="true"><svg class="icon"><use href="./claro-icons.svg#document"></use></svg><svg class="icon"><use href="./claro-icons.svg#bell"></use></svg><svg class="icon"><use href="./claro-icons.svg#globe"></use></svg><svg class="icon"><use href="./claro-icons.svg#play"></use></svg><svg class="icon"><use href="./claro-icons.svg#calendar"></use></svg><svg class="icon"><use href="./claro-icons.svg#send"></use></svg></div><div class="feature-copy"><strong>Icons</strong><span>A consistent set for instructions, actions, and status.</span></div></a>
+          <a class="feature-card" href="#typography"><div class="feature-art type-art" aria-hidden="true"><span>Aa</span><small>DM Sans</small></div><div class="feature-copy"><strong>Typography</strong><span>DM Sans for the app, with patient-sized type roles.</span></div></a>
+          <a class="feature-card" href="#buttons"><div class="feature-art component-art" aria-hidden="true"><span class="demo-button dark">Continue</span><span class="demo-button outline">Review steps</span><span class="demo-field">Your question</span></div><div class="feature-copy"><strong>Components</strong><span>Reusable controls with clear states and large targets.</span></div></a>
+          <a class="feature-card" href="#patient"><div class="feature-art patient-art" aria-hidden="true"><div class="mini-document"><b>Your next steps</b><span></span><span></span><em>Review your instructions</em></div></div><div class="feature-copy"><strong>Patient patterns</strong><span>One useful step at a time, with care-team provenance.</span></div></a>
+          <a class="feature-card" href="#clinic"><div class="feature-art clinic-art" aria-hidden="true"><span>Draft</span><b>Preview</b><span>Review</span><span>Send</span></div><div class="feature-copy"><strong>Clinic workflow</strong><span>Structured entry, patient preview, review, and send.</span></div></a>
+        </div>
+        <p class="notice">Proposal v0.5 · This reference is for design review. Example content is fictional and does not provide medical advice.</p>
+      </section>
+      <section id="brand" class="doc-section"><div class="section-heading"><div class="overline">Foundations</div><h2>Brand</h2><p>The transparent Claro wordmark uses a lightbulb as the final letter. Use the full mark with room for its rays and base.</p></div><div class="logo-surfaces"><div class="logo-artboard"><img src="./assets/claro-logo.png" alt="Claro wordmark in yellow-orange with a lightbulb forming the final letter"><span>Warm light surface</span></div><div class="logo-artboard dark"><img src="./assets/claro-logo.png" alt=""><span>Dark surface</span></div></div><p class="supporting">The same transparent PNG appears on both surfaces. See the <a href="./brand-reference.md">brand usage notes</a>.</p></section>
+      <section id="colors" class="doc-section"><div class="section-heading"><div class="overline">Foundations</div><h2>Colors</h2><p>Light cream and beige carry the app. Dark orange identifies actions; the brighter orange belongs to the Claro mark. Status colors always come with words.</p></div><div class="swatch-grid"><div class="swatch"><div style="background:#fffdf9"></div><b>Canvas</b><code>#FFFDF9</code></div><div class="swatch"><div style="background:#f0e4d0"></div><b>Beige surface</b><code>#F0E4D0</code></div><div class="swatch"><div style="background:#322f2f"></div><b>Ink</b><code>#322F2F</code></div><div class="swatch"><div style="background:#9f4e00"></div><b>Action orange</b><code>#9F4E00</code></div><div class="swatch"><div style="background:#fda80f"></div><b>Brand sun</b><code>#FDA80F</code></div><div class="swatch"><div style="background:#d9c8b0"></div><b>Beige border</b><code>#D9C8B0</code></div></div><p class="supporting">The documentation shell uses grayscale. App specimens use the founder’s light warm orange/beige direction. See the <a href="./design-system.md#color">color rules</a>.</p></section>
+      <section id="typography" class="doc-section"><div class="section-heading"><div class="overline">Foundations</div><h2>Typography</h2><p>The documentation shell uses Geist. App examples use the pitch deck’s DM Sans with larger patient reading sizes.</p></div><div class="type-list"><div><span>Display / app</span><strong class="type-display">Clarity in every next step.</strong></div><div><span>Page title / patient</span><strong class="type-title">Your next steps</strong></div><div><span>Body / patient</span><p class="type-body">Review the steps your care team gave you. You can return whenever you need to.</p></div><div><span>Label / control</span><strong class="type-label">Text size: Standard or Large</strong></div></div><p class="supporting">Patient body: 17 px standard, 21 px large. The reference navigation and component labels are intentionally more compact.</p></section>
+      <section id="icons" class="doc-section"><div class="section-heading"><div class="overline">Foundations</div><h2>Icons</h2><p>A 24 px outline grid with a 1.75 px stroke. Important actions pair an icon with a visible label.</p></div><div class="icon-grid" id="icon-grid"></div><p class="supporting"><a href="./icons.md">See icon anatomy and accessibility rules</a> · <a href="./claro-icons.svg">Open sprite</a></p></section>
+      <section id="layout" class="doc-section"><div class="section-heading"><div class="overline">Foundations</div><h2>Layout</h2><p>The reference uses a persistent sidebar and bordered content. Patient flows use a single readable column.</p></div><div class="layout-example"><div class="layout-side">Navigation</div><div class="layout-main"><div></div><div></div><div></div></div></div><p class="supporting">Patient measure ≤ 42 rem. Clinic views may use a 12-column grid, collapsing before labels or data crowd.</p></section>
+      <section id="buttons" class="doc-section"><div class="section-heading"><div class="overline">Components</div><h2>Button</h2><p>Use one primary action per task region. Labels say what will happen.</p></div><div class="specimen"><div class="specimen-row"><button class="button primary" type="button">Continue</button><button class="button secondary" type="button">Review steps</button><button class="button text" type="button">Go back</button><button class="button primary" disabled type="button">Unavailable</button></div></div><div class="specimen-caption">Patient buttons target at least 44 × 44 px; typical height is 48–56 px. Focus remains visible.</div></section>
+      <section id="forms" class="doc-section"><div class="section-heading"><div class="overline">Components</div><h2>Input and choice</h2><p>Labels persist above fields. Help and errors live beside the field they explain.</p></div><div class="specimen form-specimen"><div><label for="question">Question for your care team</label><input id="question" type="text" placeholder="Type your question"><small>Example field only; no text is saved or sent.</small></div><fieldset><legend>Text size</legend><label class="radio-choice"><input type="radio" name="sample-size" checked> Standard</label><label class="radio-choice"><input type="radio" name="sample-size"> Large</label></fieldset></div></section>
+      <section id="status" class="doc-section"><div class="section-heading"><div class="overline">Components</div><h2>Status and alerts</h2><p>Show state, cause, and the next action in words.</p></div><div class="status-grid"><div class="status-box success"><svg class="icon" aria-hidden="true"><use href="./claro-icons.svg#check"></use></svg><div><b>Instructions reviewed</b><p>This version is ready for preview.</p></div></div><div class="status-box caution"><svg class="icon" aria-hidden="true"><use href="./claro-icons.svg#alert"></use></svg><div><b>Review this step</b><p>The timing needs a care-team check before sending.</p></div></div></div></section>
+      <section id="cards" class="doc-section"><div class="section-heading"><div class="overline">Components</div><h2>Cards</h2><p>Each card groups one task or one coherent piece of information.</p></div><div class="specimen card-specimen"><div class="instruction-card"><span class="tiny-label">Do today</span><h3>Review your visit notes</h3><p>Read the steps below and keep this page where you can find it later.</p><span class="card-source">From your care team’s plan</span></div></div></section>
+      <section id="navigation" class="doc-section"><div class="section-heading"><div class="overline">Components</div><h2>Navigation</h2><p>Patient tasks show progress and a clear way back. Clinic navigation can be broader.</p></div><div class="specimen"><div class="steps"><span class="done">1 Review</span><span class="current">2 Questions</span><span>3 Finish</span></div></div></section>
+      <section id="patient" class="doc-section"><div class="section-heading"><div class="overline">Patterns</div><h2>Patient handoff</h2><p>Show source, the next useful step, and a path to ask for clarification. The text-size switch changes the specimen below.</p></div><div class="control-line"><span>Text size</span><div class="segmented" role="group" aria-label="Patient text size"><button id="standard" type="button" aria-pressed="true">Standard</button><button id="large" type="button" aria-pressed="false">Large</button></div></div><div class="patient-specimen" id="patient-specimen" data-text-size="standard"><div class="patient-top"><span class="logo-crop patient-logo"><img src="./assets/claro-logo.png" alt="Claro"></span><span>Sample visit</span></div><div class="patient-content"><span class="tiny-label">After your visit</span><h3>Your next steps</h3><p>Here is the plan your care team shared with you.</p><div class="source-line"><svg class="icon" aria-hidden="true"><use href="./claro-icons.svg#check"></use></svg> Reviewed by your care team · Sample visit</div><div class="instruction-card"><span class="tiny-label">Do today</span><h4>Review your visit notes</h4><p>Read the steps below and keep this page where you can find it later.</p></div><button class="button primary full" type="button">Check what I understood <svg class="icon" aria-hidden="true"><use href="./claro-icons.svg#arrow-right"></use></svg></button><p class="patient-note">Example only. This button does not start a clinical task.</p></div></div></section>
+      <section id="audio" class="doc-section"><div class="section-heading"><div class="overline">Patterns</div><h2>Audio</h2><p>Listening is optional and matches the reviewed written version. Playback starts only after activation.</p></div><div class="specimen pattern-specimen"><div class="pattern-head"><svg class="icon" aria-hidden="true"><use href="./claro-icons.svg#volume"></use></svg><b>Visit instructions</b><span>2 min example</span></div><button class="button secondary" id="audio-example" type="button"><svg class="icon" aria-hidden="true"><use href="./claro-icons.svg#play"></use></svg> Play instructions</button><p id="audio-status" role="status">Illustration only; no audio file is attached.</p></div></section>
+      <section id="offline" class="doc-section"><div class="section-heading"><div class="overline">Patterns</div><h2>Offline</h2><p>A saved copy names its freshness. Server actions never appear successful while disconnected.</p></div><div class="specimen pattern-specimen"><div class="status-box information"><svg class="icon" aria-hidden="true"><use href="./claro-icons.svg#download"></use></svg><div><b>Saved on this device</b><p>Updated Nov 7, 2026 at 9:00 AM · Sample copy</p></div></div><p>Reading is available offline. Sending an answer requires a connection.</p></div></section>
+      <section id="reminders" class="doc-section"><div class="section-heading"><div class="overline">Patterns</div><h2>Reminders</h2><p>Reminders point back to the original care-team instruction and distinguish delivery from completion.</p></div><div class="specimen pattern-specimen"><div class="pattern-head"><svg class="icon" aria-hidden="true"><use href="./claro-icons.svg#bell"></use></svg><b>Follow-up visit</b><span class="badge">Scheduled</span></div><p>Tue, Nov 10 at 2:00 PM · From your care team’s plan</p></div></section>
+      <section id="language" class="doc-section"><div class="section-heading"><div class="overline">Patterns</div><h2>Language</h2><p>Spanish is designed into the full flow. Real clinical translations require qualified review.</p></div><div class="specimen pattern-specimen"><div class="pattern-head"><svg class="icon" aria-hidden="true"><use href="./claro-icons.svg#globe"></use></svg><b>Español</b><span class="badge">Selected</span></div><p class="spanish-example" lang="es">Tus próximos pasos</p><small>Interface wording example; no clinical translation shown.</small></div></section>
+      <section id="clinic" class="doc-section"><div class="section-heading"><div class="overline">Patterns</div><h2>Clinic workflow</h2><p>A structured draft moves through patient preview, explicit review, and a clearly identified send state.</p></div><div class="specimen"><div class="steps clinic-steps"><span class="done">1 Draft</span><span class="done">2 Preview</span><span class="current">3 Review</span><span>4 Send</span></div><p class="supporting">Editing instructions resets the review state. Pending, sent, and failed delivery are separate outcomes.</p></div></section>
+      <footer class="doc-footer"><span>Claro Design System · v0.5</span><a href="./design-system.md">Read the full specification →</a></footer>
+    </main>
+  </div>
+  <script>
+    const iconNames = ['arrow-right','arrow-left','chevron-down','check','close','info','alert','help','play','pause','volume','download','offline','bell','calendar','clock','globe','document','edit','send','search','menu','settings'];
+    document.getElementById('icon-grid').innerHTML = iconNames.map(name => `<div class="icon-cell"><svg class="icon" aria-hidden="true"><use href="./claro-icons.svg#${name}"></use></svg><span>${name.replaceAll('-', ' ')}</span></div>`).join('');
+    const root = document.documentElement;
+    function setTheme(theme) {
+      root.dataset.theme = theme;
+      document.getElementById('light-theme').setAttribute('aria-pressed', String(theme === 'light'));
+      document.getElementById('dark-theme').setAttribute('aria-pressed', String(theme === 'dark'));
+      try { localStorage.setItem('claro-docs-theme', theme); } catch (_) {}
+    }
+    let theme = 'light';
+    try { theme = localStorage.getItem('claro-docs-theme') || 'light'; } catch (_) {}
+    setTheme(theme === 'dark' ? 'dark' : 'light');
+    document.getElementById('light-theme').addEventListener('click', () => setTheme('light'));
+    document.getElementById('dark-theme').addEventListener('click', () => setTheme('dark'));
+    function setSize(size) {
+      document.getElementById('patient-specimen').dataset.textSize = size;
+      document.getElementById('standard').setAttribute('aria-pressed', String(size === 'standard'));
+      document.getElementById('large').setAttribute('aria-pressed', String(size === 'large'));
+      try { localStorage.setItem('claro-preview-text-size', size); } catch (_) {}
+    }
+    let size = 'standard';
+    try { size = localStorage.getItem('claro-preview-text-size') || 'standard'; } catch (_) {}
+    setSize(size === 'large' ? 'large' : 'standard');
+    document.getElementById('standard').addEventListener('click', () => setSize('standard'));
+    document.getElementById('large').addEventListener('click', () => setSize('large'));
+    const search = document.getElementById('site-search');
+    function filterNav() {
+      const query = search.value.trim().toLowerCase();
+      let matches = 0;
+      for (const link of document.querySelectorAll('#sidebar-nav .nav-group a')) {
+        const show = !query || link.textContent.toLowerCase().includes(query);
+        link.hidden = !show;
+        if (show) matches++;
+      }
+      document.getElementById('no-results').hidden = matches > 0;
+    }
+    search.addEventListener('input', filterNav);
+    document.addEventListener('keydown', event => {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') { event.preventDefault(); search.focus(); }
+    });
+    for (const link of document.querySelectorAll('#sidebar-nav a[href^="#"]')) link.addEventListener('click', () => {
+      for (const item of document.querySelectorAll('#sidebar-nav a')) item.classList.remove('active');
+      link.classList.add('active');
+    });
+    document.getElementById('audio-example').addEventListener('click', () => { document.getElementById('audio-status').textContent = 'Preview only — no audio played.'; });
+  </script>
+</body>
+</html>

@@ -45,16 +45,37 @@ Before using real patient information or connecting to a live EHR, the team need
 
 ## Repository layout
 
-This is the starting layout for the planned monorepo. The directories are placeholders until the app stack and shared interfaces are chosen.
-
 ```text
 apps/
-  web/          Prototype for patient and clinic workflows, if web-first is chosen
-  mobile/       Patient-facing mobile app, if mobile-first is chosen
+  web/          Patient MVP prototype (Vite + React + TypeScript), with a read-only clinic flag view
+  mobile/       Placeholder for a patient-facing mobile app, if mobile-first is chosen
 packages/
-  shared/       Shared product logic and types, once defined
-docs/           Product, research, and integration decisions
+  shared/       Types and fictional sample discharge cases (EN + ES)
+docs/           Design system, tokens, assets, and build decisions (docs/decisions.md)
 ```
+
+## Running the prototype
+
+The web prototype uses **fictional sample data only**: two discharge cases, a pneumonia case on oral antibiotics and an ankle fracture with follow-up. It has no backend and no LLM calls. State (language, text size, answers, done marks, and flags) is kept in the browser's `localStorage`. The app renders medical text verbatim from `packages/shared/src/cases.ts`; it never generates, rewrites, or translates that text.
+
+Requirements: Node 20+ and pnpm 10.
+
+```sh
+pnpm install
+pnpm --filter @claro/web exec playwright install chromium   # first time only, for e2e
+pnpm dev        # http://localhost:5173
+pnpm test       # Vitest: data, .ics generator, components, verbatim-content check
+pnpm e2e        # Playwright: every case in EN/ES × Standard/Large at 375 px, axe on each patient screen, 320 px reflow
+pnpm build      # type-check and production build to apps/web/dist
+```
+
+Routes:
+
+- `/`: prototype index
+- `/p/pneumonia-sample` and `/p/ankle-sample`: patient flow (language → summary → teach-back → reminders), with "Ask my care team" on every screen
+- `/clinic`: read-only list of patient flags for each case (stored in the same browser)
+
+Choices made where the brief was silent are logged in [docs/decisions.md](docs/decisions.md).
 
 ## Kickoff follow-ups
 
